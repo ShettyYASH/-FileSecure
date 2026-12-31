@@ -1,5 +1,9 @@
 # FileSure Company Story
 
+## Live Demo
+
+[FileSure Company Story](https://file-sure-green.vercel.app/)
+
 A responsive, one-minute company overview built from the fictional MCA-style filings in `src/data/filings.json`. It summarizes the company, charts revenue and profit, turns filings into a chronological timeline, and explains data-quality issues instead of silently hiding them. The Test Data drawer lets reviewers try the supplied records, empty or malformed input, and a 181-filing long-data preset.
 
 ## Architecture
